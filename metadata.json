@@ -1,0 +1,5 @@
+{
+  "name": "Then-Now Fact Checker",
+  "description": "A political fact-checking tool that uses AI to compare past promises with present actions using real-time search grounding.",
+  "requestFramePermissions": []
+}
